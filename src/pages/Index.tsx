@@ -1,4 +1,5 @@
 import { Navigation } from "@/components/Navigation";
+import Hero3D from "@/components/Hero3D";
 import { Footer } from "@/components/Footer";
 import { Button } from "@/components/ui/button";
 import { BookOpen, Users, Bot, Star, TrendingUp, Award, FileText, MessageCircle, Target, Heart, Lightbulb, Coffee } from "lucide-react";
@@ -257,6 +258,15 @@ export default function Index() {
             >
               Learn More
             </Button>
+          </div>
+
+          {/* 3D mentorship constellation — first-load signature, drag to spin */}
+          <div className="relative mx-auto mb-10 max-w-4xl overflow-hidden rounded-3xl border border-[#FFD600]/25 bg-[#0a0a0a]">
+            <Hero3D className="h-[300px] w-full md:h-[360px]" />
+            <p className="relative border-t border-white/10 px-4 py-2 text-center text-xs text-gray-400">
+              Your senior, at the centre — drag to spin the constellation ·{' '}
+              <a href="#features" className="font-semibold text-[#FFD600]">See what a senior unlocks ↓</a>
+            </p>
           </div>
           
           {/* Stats Row */}
