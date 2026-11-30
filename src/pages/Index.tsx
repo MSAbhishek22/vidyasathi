@@ -1,5 +1,6 @@
 import { Navigation } from "@/components/Navigation";
 import Hero3D from "@/components/Hero3D";
+import WinnerSections from "@/components/WinnerSections";
 import { Footer } from "@/components/Footer";
 import { Button } from "@/components/ui/button";
 import { BookOpen, Users, Bot, Star, TrendingUp, Award, FileText, MessageCircle, Target, Heart, Lightbulb, Coffee } from "lucide-react";
@@ -525,6 +526,8 @@ export default function Index() {
           </Button>
         </div>
       </section>
+
+      <WinnerSections />
 
       <Footer />
     </div>
